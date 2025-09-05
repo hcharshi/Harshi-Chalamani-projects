@@ -1,0 +1,249 @@
+/* Global input fix - add this at the top */
+input[type="text"], 
+input[type="password"], 
+input[type="email"], 
+input[type="number"],
+select,
+textarea {
+  color: #333 !important;
+  background-color: white !important;
+}
+
+/* Dark text for all form controls */
+.quiz-container input,
+.quiz-container select,
+.quiz-container textarea {
+  color: #333 !important;
+}
+
+.quiz-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.quiz-box {
+  background: white;
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  min-width: 500px;
+  max-width: 600px;
+  text-align: center;
+}
+
+.quiz-box h1, .quiz-box h2, .quiz-box h3 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.username-input, .session-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #333;  /* Fix: Added text color */
+  background: white;  /* Fix: Ensure white background */
+}
+
+.username-input::placeholder, .session-input::placeholder {
+  color: #999;  /* Fix: Placeholder text color */
+}
+
+.lobby-sections {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.start-section, .join-section {
+  flex: 1;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.config-select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  color: #333;  /* Fix: Added text color */
+  background: white;  /* Fix: Ensure white background */
+}
+
+.primary-btn, .secondary-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.primary-btn {
+  background: #667eea;
+  color: white;
+}
+
+.primary-btn:hover:not(:disabled) {
+  background: #5a67d8;
+  transform: translateY(-2px);
+}
+
+.secondary-btn {
+  background: #48bb78;
+  color: white;
+}
+
+.secondary-btn:hover:not(:disabled) {
+  background: #38a169;
+  transform: translateY(-2px);
+}
+
+.primary-btn:disabled, .secondary-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-size: 14px;
+  margin: 0 10px;
+}
+
+.error {
+  color: #dc3545;
+  margin-top: 10px;
+  padding: 10px;
+  background: #f8d7da;
+  border-radius: 5px;
+}
+
+/* Waiting Room Styles */
+.session-info {
+  background: #e7f3ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.session-info p {
+  margin: 5px 0;
+  color: #333;  /* Fix: Added text color */
+}
+
+.participants {
+  margin: 20px 0;
+}
+
+.player-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.player {
+  background: #f0f0f0;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #333;  /* Fix: Added text color */
+}
+
+.timer {
+  font-size: 18px;
+  margin: 20px 0;
+  color: #667eea;
+}
+
+.waiting-text {
+  color: #666;
+  font-style: italic;
+}
+
+/* Game Styles */
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #666;
+}
+
+.question {
+  font-size: 20px;
+  margin: 30px 0;
+  color: #333;
+  min-height: 60px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.option {
+  padding: 15px;
+  background: #f8f9fa;
+  border: 2px solid #dee2e6;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: left;
+  color: #333;  /* Fix: Added text color for unselected */
+}
+
+.option:hover {
+  background: #e9ecef;
+  border-color: #667eea;
+  color: #333;  /* Fix: Maintain text color on hover */
+}
+
+.option.selected {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+/* Results Styles */
+.final-score {
+  font-size: 24px;
+  margin: 30px 0;
+  color: #333;  /* Fix: Added text color */
+}
+
+.final-score strong {
+  color: #667eea;
+  font-size: 32px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .lobby-sections {
+    flex-direction: column;
+  }
+  
+  .quiz-box {
+    min-width: auto;
+    width: 100%;
+  }
+}
